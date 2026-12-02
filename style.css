@@ -2266,7 +2266,7 @@ html[data-theme="light"] .sun-icon {
 }
 
 .gallery-stats strong,
-.gallery-stats span {
+.gallery-stats > div > span {
   display: block;
 }
 
@@ -2275,7 +2275,7 @@ html[data-theme="light"] .sun-icon {
   font-size: 1.25rem;
 }
 
-.gallery-stats span {
+.gallery-stats > div > span {
   margin-top: .2rem;
   color: var(--muted);
   font-size: .65rem;
